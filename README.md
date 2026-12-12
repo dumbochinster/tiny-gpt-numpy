@@ -12,6 +12,37 @@ python train.py              # teach the model
 python generate.py --prompt "ROMEO:"
 ```
 
+## Results
+
+Trained the default model (0.8M params) on Tiny Shakespeare for 1500 steps on my laptop CPU, about 13 minutes.
+
+| step | 250 | 500 | 750 | 1000 | 1250 | 1500 |
+|---|---|---|---|---|---|---|
+| val loss | 2.24 | 2.00 | 1.89 | 1.81 | 1.76 | 1.70 |
+
+(random guessing would be ln(65) = 4.17)
+
+`python generate.py --prompt "ROMEO:" --length 400 --seed 7`
+
+```
+ROMEO:
+For that friends, what would long of well.
+
+ISABELLA:
+Metter, my swords, cannot to mught of yourself,
+Dike preison my comby this boy.
+
+DUTANIUS:
+My life thy mound but hine live
+With the heavil hath cannot state this to the not
+And crown then that is lifes, and him
+I heaven to true and his hand in the weonce,
+That taken tell then their worservants to sin
+In theirs with good and dispression!
+```
+
+Not Shakespeare, but it learned on its own that plays have NAMES IN CAPS, a colon, line breaks, and mostly real english words. It started out typing random characters. Training longer / a bigger model would get it further.
+
 ## The whole idea in one sentence
 
 A GPT just **guesses the next character**. Over and over. That's it.

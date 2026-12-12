@@ -5,3 +5,4 @@ data/input.txt
 .venv/
 venv/
 .pytest_cache/
+train_log.txt
